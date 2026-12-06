@@ -2,7 +2,9 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Kodoku05/u-adzinsyariif-last-slice-one-line-12be72c5/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 [![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Kodoku05/u-adzinsyariif-last-slice-one-line-12be72c5/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 
-A deterministic program that writes one line of at most 140 characters in the voice of the last slice of pizza to `/output/entry.txt`. Uses Node 22 and its standard library only.
+# The last slice
+
+A small Node 22 program writes one line of at most 140 characters in the voice of the last slice of pizza to `/output/entry.txt`.
 
 ## Run it
 
@@ -10,6 +12,6 @@ A deterministic program that writes one line of at most 140 characters in the vo
 MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Without `MAKEFUN_OUTPUT_DIR`, output goes to `/output/entry.txt`.
+The program validates the line before writing: 1–140 Unicode code points, a single nonblank line, and no surrounding whitespace. Set `MAKEFUN_OUTPUT_DIR` to choose an output directory; the default is `/output`.
 
-Built for [make.fun](https://make.fun).
+Made for [make.fun](https://make.fun).
